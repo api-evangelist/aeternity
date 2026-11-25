@@ -126,6 +126,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Aeternity Middleware Overlay](https://apis.io/overlays/aeternity/aeternity-middleware-overlay/)
 - [Aeternity Node Overlay](https://apis.io/overlays/aeternity/aeternity-node-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aeternity API Rules](https://apis.io/rules/aeternity/aeternity-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -151,6 +157,12 @@ Published request limits.
 
 - [Aeternity Rate Limits](https://apis.io/rate-limits/aeternity/aeternity-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Aeternity Finops](https://apis.io/finops/aeternity/aeternity-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -168,18 +180,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.6** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
 | Contract quality | 55.1 |
-| Contract governance | 4.5 |
-| Operational transparency | 65.8 |
+| Contract governance | 18.2 |
+| Operational transparency | 61.9 |
 | Developer ergonomics | 80.4 |
-| Access clarity | 21.1 |
+| Access clarity | 21.3 |
 
-**Agent readiness 45.2** — agent-ready (gated down from agent-native)
+**Agent readiness 48.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -200,12 +212,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aeternity/](https://apis.io/providers/aeternity/).
 
